@@ -18,7 +18,7 @@ einen Auftrag nennen („Mach Auftrag A3 aus AUFTRAEGE.md“), fertig.
 - Stimmen: Gesprochene Sätze liegen als MP3 in `stimmen/<figur>/`. Wer Texte ändert oder neue Sätze
   einbaut (auch Lernpakete, A1), ruft danach `python3 tools/stimmen.py sammeln` und
   `python3 tools/stimmen.py erzeugen` auf (nur in der Cloud-Umgebung „rechenbart“, dort steckt der
-  OpenAI-Schlüssel; der Schlüssel läuft am 15.12.2026 ab). Stimmen und Regie je Figur stehen oben in
+  OpenAI-Schlüssel; am 9.12.2026 erneuert, ohne Ablaufdatum). Stimmen und Regie je Figur stehen oben in
   `tools/stimmen.py`. Fehlliste aus dem Elternbereich nachtragen: `tools/stimmen.py nachtrag datei.txt`.
   Der Kapitän ist vorerst KI (Stephans Aufnahmen liegen bewusst NICHT im öffentlichen Repo).
 - Zeitdruck ist gewollt und wird trainiert, aber nur über die Sanduhr (`SAND()`, Stufen im
@@ -201,7 +201,7 @@ Neue Lernwörter kommen als **neues Blatt** in die bestehende Liste (erscheinen 
 mit Lückenfüllern, Geschichte und Stimmen; fehlende Mama-Merk-Tipps für neue Lücken-Arten werden in `MAMA_TIPPS`
 (index.html) ergänzt. Danach automatischer Test und direkt nach `main`. Bei Unsicherheit
 (PDF unlesbar, Artikel unklar, Test rot) nur auf den Branch `lernwoerter-neu` – Stephan bekommt eine Push-Nachricht.
-Erinnerung zum Verlängern des OpenAI-Schlüssels: 8.12.2026 (geplante Aufgabe).
+OpenAI-Schlüssel am 9.12.2026 erneuert (ohne Ablaufdatum), Erinnerung erledigt.
 
 - Deutsch: Lernwörter 1–3 (im Spiel vollständig), Nomen und Satzanfänge groß, Nomen finden, Quatschsätze.
 - Mathe: Zahlenraum bis 100 mit Zehnerzahlen (ZE ± Z, Z ± Z) – laut Stephan sitzt das sicher; Kopfrechnen bis 20 mit
