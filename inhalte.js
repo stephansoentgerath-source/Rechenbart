@@ -16,9 +16,9 @@
    ============================================================================ */
 
 const LERNWOERTER=[
- {id:"herbst-2026", name:"Faltblätter 1 bis 3 (Herbst 2026)",
+ {id:"herbst-2026", name:"Faltblätter 1 bis 4 (Herbst 2026)",
   /* Nummer des Blatts: kurze Beschreibung */
-  blaetter:{1:"x und chs", 2:"Sp und St", 3:"Farben"},
+  blaetter:{1:"x und chs", 2:"Sp und St", 3:"Farben", 4:"d und t am Wortende"},
   /* Ein Wort pro Zeile: [Blatt, Wort, Artikel oder 0, [Anfang, Lücke, Ende], [richtig und zwei falsche Lückenfüller]] */
   woerter:[
    [1, "Axt", "die", ["A", "x", "t"], ["x", "ks", "chs"]],
@@ -53,13 +53,25 @@ const LERNWOERTER=[
    [3, "Fuß", "der", ["Fu", "ß", ""], ["ß", "s", "ss"]],
    [3, "Ohr", "das", ["O", "h", "r"], ["h", "hh", "ch"]],
    [3, "Rüssel", "der", ["Rü", "ss", "el"], ["ss", "s", "ß"]],
-   [3, "rennen", 0, ["re", "nn", "en"], ["nn", "n", "mm"]]
+   [3, "rennen", 0, ["re", "nn", "en"], ["nn", "n", "mm"]],
+   [4, "Hund", "der", ["Hun", "d", ""], ["d", "t", "dt"]],
+   [4, "Hand", "die", ["Han", "d", ""], ["d", "t", "dt"]],
+   [4, "Freund", "der", ["Freun", "d", ""], ["d", "t", "dt"]],
+   [4, "Kind", "das", ["Kin", "d", ""], ["d", "t", "dt"]],
+   [4, "Bild", "das", ["Bil", "d", ""], ["d", "t", "dt"]],
+   [4, "und", 0, ["un", "d", ""], ["d", "t", "dt"]],
+   [4, "Luft", "die", ["Luf", "t", ""], ["t", "d", "dt"]],
+   [4, "Brot", "das", ["Bro", "t", ""], ["t", "d", "dt"]],
+   [4, "Zeit", "die", ["Zei", "t", ""], ["t", "d", "dt"]],
+   [4, "Heft", "das", ["Hef", "t", ""], ["t", "d", "dt"]],
+   [4, "Zelt", "das", ["Zel", "t", ""], ["t", "d", "dt"]]
   ],
   /* Geschichten für das Lese-Diktat. l = Blatt, t = Titel, p = zwei Seiten Text. Jede Geschichte enthält alle Wörter ihres Blatts. */
   geschichten:[
    {"l": 1, "t": "Die Hexe und der Keks", "p": ["Im Wald wohnt eine Hexe. Sie hat sechs Tiere. Ein Fuchs, ein Dachs und ein Ochse sind auch dabei. Heute will die Hexe einen Keks backen. Sie holt den Mixer. Dann liest sie den Text im Backbuch.", "Da steht: Nimm extra viel Zucker! Der Fuchs will helfen. Er holt mit der Axt Holz für den Ofen. Der Dachs und der Ochse boxen aus Spaß vor der Tür. Bald ist der Keks fertig. Er ist so groß wie ein Rad! Alle sechs Tiere essen mit."]},
    {"l": 2, "t": "Der Stier mit dem Spiegel", "p": ["Moritz findet am Strand einen alten Stiefel. Daneben ist eine Spur im Sand. Wer war das? Moritz folgt der Spur eine ganze Stunde lang. Hinter einem großen Stein steht ein Stier. Der Stier sitzt auf einem Stuhl!", "Er schaut in einen Spiegel. Ein Strahl der Sonne fällt auf die Spitze von seinem Horn. Der Stier lacht. Er sagt: Das ist mein liebstes Spiel! Moritz lacht auch. So ein Spaß! Dann gibt er dem Stier den Stiefel zurück."]},
-   {"l": 3, "t": "Krümel malt ein Bild", "p": ["Krümel will ein Bild malen. Er holt jede Farbe, die er hat: rot, gelb, blau und grün. Er malt einen Elefanten. Der Rüssel wird blau. Ein Ohr wird rot, das andere Ohr wird gelb.", "Da tritt Krümel mit dem Fuß in die Farbe. Oh nein! Jetzt ist sein Fuß grün. Er will schnell zum Wasser rennen. Überall sind bunte Flecken. Der Kapitän lacht: Dein Bild ist schön! Nur mein Bart bleibt weiß und mein Hut bleibt schwarz."]}
+   {"l": 3, "t": "Krümel malt ein Bild", "p": ["Krümel will ein Bild malen. Er holt jede Farbe, die er hat: rot, gelb, blau und grün. Er malt einen Elefanten. Der Rüssel wird blau. Ein Ohr wird rot, das andere Ohr wird gelb.", "Da tritt Krümel mit dem Fuß in die Farbe. Oh nein! Jetzt ist sein Fuß grün. Er will schnell zum Wasser rennen. Überall sind bunte Flecken. Der Kapitän lacht: Dein Bild ist schön! Nur mein Bart bleibt weiß und mein Hut bleibt schwarz."]},
+   {"l": 4, "t": "Das Zelt am Strand", "p": ["Moritz und sein Freund bauen ein Zelt. Ein Kind aus dem Dorf hilft ihnen. Der Hund bellt vor Freude. Die Luft ist warm. Die Zeit vergeht schnell.", "Am Abend gibt es Brot. Moritz holt sein Heft. Er malt ein Bild vom Zelt. Der Hund legt sich daneben. Der Freund reicht ihm die Hand. Jetzt ist es still."]}
   ]}
 ];
 

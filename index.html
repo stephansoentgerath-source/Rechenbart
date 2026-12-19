@@ -1134,6 +1134,8 @@ const MAMA_TIPPS={x:'Mama-Tipp: In diesem Wort hörst du ks. Hier schreibst du e
  nn:'Mama-Tipp: Nach einem kurzen Laut kommt oft ein doppelter Buchstabe.',
  z:'Mama-Tipp: Nach r, l und n schreibst du nur z, nie tz.',
  b:'Mama-Tipp: Hörst du b oder p? Verlängere das Wort, zum Beispiel gelb, gelbe.',
+ d:'Mama-Tipp: Am Ende hörst du t, du schreibst aber d. Verlängere das Wort: Hund, Hunde.',
+ t:'Mama-Tipp: Hörst du am Ende d oder t? Verlängere das Wort, zum Beispiel Zelt, Zelte.',
  _:'Mama-Tipp: Ein neues Wort! Hör genau hin und schwing die Silben mit.'};
 const mamaTipp=w=>{const W=WORDS.find(x=>x.w===w);return MAMA_TIPPS[W&&W.g?W.g[1]:'_']||MAMA_TIPPS._};
 /* Ein Wort diktieren und kontrollieren lassen (Test-Diktat und Überraschungs-Wort). Liefert true/false. */
@@ -1197,7 +1199,7 @@ const zeT=()=>{let a=rand(11,79);if(a%10===0)a++;return[a,z(1,Math.floor((99-a)/
 /* Rechen-Stufe für das ganze Spiel (Elternbereich, S.rechnen): leicht = Zehnerzahlen dazu/weg (46 + 30),
    mittel = zweistellig ohne Übergang (42 + 25, Vorgabe), schwer = mit Übergang (47 + 25).
    rGen(op, leichter): leichter = eine Stufe unter der eingestellten (für Abwechslung, z. B. mit 'ze' markierte Aufgaben). */
-const STUFEN=['leicht','mittel','schwer'],RSTUFE=()=>STUFEN.includes(S.rechnen)?S.rechnen:'mittel';
+const STUFEN=['leicht','mittel','schwer'],RSTUFE=()=>STUFEN.includes(S.rechnen)?S.rechnen:'schwer';
 const ohneP=()=>{let a,b;do{a=rand(21,68);b=rand(11,29)}while(a%10===0||b%10===0||a%10+b%10>9||a+b>99);return[a,b]},
  ohneM=()=>{let a,b;do{a=rand(35,98);b=rand(11,29)}while(a%10===0||b%10===0||a%10<b%10);return[a,b]};
 const rGen=(op,leichter)=>{const st=STUFEN[Math.max(0,STUFEN.indexOf(RSTUFE())-(leichter?1:0))];if(st==='leicht')return op==='+'?zeT:zeM;if(st==='mittel')return op==='+'?ohneP:ohneM;return op==='+'?genP:genM};

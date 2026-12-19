@@ -1197,6 +1197,10 @@
 },
 {
 "who": "lehrerin",
+"text": "Am Abend gibt es Brot. Moritz holt sein Heft. Er malt ein Bild vom Zelt. Der Hund legt sich daneben. Der Freund reicht ihm die Hand. Jetzt ist es still."
+},
+{
+"who": "lehrerin",
 "text": "Anleitung: Gespenster vertreiben. Gespenster mögen kein Licht. Mach die gelbe Lampe an."
 },
 {
@@ -1221,7 +1225,15 @@
 },
 {
 "who": "lehrerin",
+"text": "Bild"
+},
+{
+"who": "lehrerin",
 "text": "Birne"
+},
+{
+"who": "lehrerin",
+"text": "Brot"
 },
 {
 "who": "lehrerin",
@@ -1637,6 +1649,10 @@
 },
 {
 "who": "lehrerin",
+"text": "Freund"
+},
+{
+"who": "lehrerin",
 "text": "Fuchs"
 },
 {
@@ -1677,7 +1693,15 @@
 },
 {
 "who": "lehrerin",
+"text": "Hand"
+},
+{
+"who": "lehrerin",
 "text": "Hase"
+},
+{
+"who": "lehrerin",
+"text": "Heft"
 },
 {
 "who": "lehrerin",
@@ -1694,6 +1718,10 @@
 {
 "who": "lehrerin",
 "text": "Hosen haben zwei Nasen."
+},
+{
+"who": "lehrerin",
+"text": "Hund"
 },
 {
 "who": "lehrerin",
@@ -1757,6 +1785,10 @@
 },
 {
 "who": "lehrerin",
+"text": "Kind"
+},
+{
+"who": "lehrerin",
 "text": "Krone"
 },
 {
@@ -1793,6 +1825,10 @@
 },
 {
 "who": "lehrerin",
+"text": "Luft"
+},
+{
+"who": "lehrerin",
 "text": "Löwe"
 },
 {
@@ -1814,6 +1850,10 @@
 {
 "who": "lehrerin",
 "text": "Moritz ist ein Name."
+},
+{
+"who": "lehrerin",
+"text": "Moritz und sein Freund bauen ein Zelt. Ein Kind aus dem Dorf hilft ihnen. Der Hund bellt vor Freude. Die Luft ist warm. Die Zeit vergeht schnell."
 },
 {
 "who": "lehrerin",
@@ -1969,6 +2009,14 @@
 },
 {
 "who": "lehrerin",
+"text": "Zeit"
+},
+{
+"who": "lehrerin",
+"text": "Zelt"
+},
+{
+"who": "lehrerin",
 "text": "Zieh das Segel ein. Dazu ziehst du den gelben Hebel. Nicht den grünen!"
 },
 {
@@ -1989,6 +2037,22 @@
 },
 {
 "who": "lehrerin",
+"text": "das Bild"
+},
+{
+"who": "lehrerin",
+"text": "das Brot"
+},
+{
+"who": "lehrerin",
+"text": "das Heft"
+},
+{
+"who": "lehrerin",
+"text": "das Kind"
+},
+{
+"who": "lehrerin",
 "text": "das Ohr"
 },
 {
@@ -1997,7 +2061,15 @@
 },
 {
 "who": "lehrerin",
+"text": "das Zelt"
+},
+{
+"who": "lehrerin",
 "text": "der Dachs"
+},
+{
+"who": "lehrerin",
+"text": "der Freund"
 },
 {
 "who": "lehrerin",
@@ -2006,6 +2078,10 @@
 {
 "who": "lehrerin",
 "text": "der Fuß"
+},
+{
+"who": "lehrerin",
+"text": "der Hund"
 },
 {
 "who": "lehrerin",
@@ -2065,7 +2141,15 @@
 },
 {
 "who": "lehrerin",
+"text": "die Hand"
+},
+{
+"who": "lehrerin",
 "text": "die Hexe"
+},
+{
+"who": "lehrerin",
+"text": "die Luft"
 },
 {
 "who": "lehrerin",
@@ -2078,6 +2162,10 @@
 {
 "who": "lehrerin",
 "text": "die Stunde"
+},
+{
+"who": "lehrerin",
+"text": "die Zeit"
 },
 {
 "who": "lehrerin",
@@ -2109,6 +2197,10 @@
 },
 {
 "who": "lehrerin",
+"text": "und"
+},
+{
+"who": "lehrerin",
 "text": "weiß"
 },
 {
@@ -2137,6 +2229,10 @@
 },
 {
 "who": "mama",
+"text": "Mama-Tipp: Am Ende hörst du t, du schreibst aber d. Verlängere das Wort: Hund, Hunde."
+},
+{
+"who": "mama",
 "text": "Mama-Tipp: Das ist ein Merkwort. Das üben wir gleich nochmal zusammen."
 },
 {
@@ -2158,6 +2254,10 @@
 {
 "who": "mama",
 "text": "Mama-Tipp: Fahr mit dem Finger unter dem Wort entlang und vergleiche jeden Buchstaben."
+},
+{
+"who": "mama",
+"text": "Mama-Tipp: Hörst du am Ende d oder t? Verlängere das Wort, zum Beispiel Zelt, Zelte."
 },
 {
 "who": "mama",

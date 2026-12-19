@@ -57,7 +57,7 @@ einen Auftrag nennen („Mach Auftrag A3 aus AUFTRAEGE.md“), fertig.
 ändern. Lernwörter: neue Blätter der Klasse kommen über die Sonntags-Prüfung (siehe „Stand der Klasse“); sonst nur auf Stephans Wort.
 
 ~~**A2 Rechnen einstellbar machen.**~~ **Erledigt 16.11.2026.** Elternbereich „Rechnen“ (`S.rechnen`) gilt im
-ganzen Spiel: leicht = Zehnerzahlen dazu/weg (46 + 30), **mittel = zweistellig ohne Übergang (Vorgabe)**, schwer =
+ganzen Spiel: leicht = Zehnerzahlen dazu/weg (46 + 30), mittel = zweistellig ohne Übergang, **schwer = (Vorgabe seit 19.12.2026, auf Stephans Wunsch)**
 mit Übergang. Alle Rechenaufgaben holen ihre Zahlen über `rGen(op, leichter)` (`leichter` = eine Stufe darunter, für
 Abwechslung); Duelle über `duelTask` (1 = Zehnerzahlen, 2 = Stufe darunter, 3 = Stufe). Neue Rechenaufgaben bitte
 immer über `rGen()` bauen, keine festen Zahlenbereiche.
@@ -205,7 +205,7 @@ OpenAI-Schlüssel am 9.12.2026 erneuert (ohne Ablaufdatum), Erinnerung erledigt.
 
 - Deutsch: Lernwörter 1–3 (im Spiel vollständig), Nomen und Satzanfänge groß, Nomen finden, Quatschsätze.
 - Mathe: Zahlenraum bis 100 mit Zehnerzahlen (ZE ± Z, Z ± Z) – laut Stephan sitzt das sicher; Kopfrechnen bis 20 mit
-  und ohne Übergang; Verdoppeln bis 20; „Flink wie die Mäuse“ mit Zeitvorgabe; Kinokiosk (Geld). Spiel-Vorgabe daher
+  und ohne Übergang; Verdoppeln bis 20; „Flink wie die Mäuse“ mit Zeitvorgabe; Kinokiosk (Geld). Spiel-Vorgabe war daher
   „mittel“ (zweistellig ohne Übergang). Zweistellig mit Übergang kommt im Unterricht noch.
 - Sachunterricht: Gesunde Ernährung (Zucker-Check), „Das kleine WIR“, Gefühle (Morgenkreis).
 - Moki ist das Klassen-Kuscheltier.
